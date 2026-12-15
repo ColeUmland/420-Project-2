@@ -12,8 +12,8 @@ Training Method: Train & Test Splitting & K-Fold Cross Validation. We tried a tr
 
 Findings:
 
-Model | Logistic Regression | Random Forests | LASSO | XGBOOST | Ensemble Model |
-
-RMSLE via Cross Validation | .636 | .467 | .589 | .453 | .464 |
+| Model | Logistic Regression | Random Forests | LASSO | XGBOOST | Ensemble Model |
+|---|---|---|---|---|---|
+| RMSLE via Cross Validation | .636 | .467 | .589 | .453 | .464 |
 
 Via Test Set RMSLE, XGBOOST had the smallest RMSLE on the test set. Not only this, but the predictive score of XGBOOST was outside of the RMSLE standard deviation across training folds of the other models, meaning it had the greatest predictive ability of our five models.
