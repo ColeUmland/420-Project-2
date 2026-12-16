@@ -2,7 +2,7 @@
 
 Project Description and Details: For this project, we competed in a Kaggle competition. The Kaggle competition  was an existing Kaggle competition from 9 years ago. Our challenge was to reduce the Root Mean Squared Log Error (RMSLE).
 
-We were given a data set containing information about taxi rides from the greater New York City area. The variables gave us insight in pickup and drop-off locations within New York (City) as well as time , date, taxi company, and if the information was uploaded via the taxi or if it was held and uploaded later.
+We were given a data set containing information about taxi rides from the greater New York City area. The variables gave us insight in pickup and drop-off locations within New York City as well as time , date, taxi company, and if the information was uploaded via the taxi or if it was held and uploaded later.
 
 Goal: Practice the workflow of a Data Scientist from exploring data to building, evaluating, and communicating predictive models.
 
