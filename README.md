@@ -17,3 +17,23 @@ Findings:
 | RMSLE via Cross Validation | .636 | .467 | .589 | .453 | .464 |
 
 Via Test Set RMSLE, XGBOOST had the smallest RMSLE on the test set. Not only this, but the predictive score of XGBOOST was outside of the RMSLE standard deviation across training folds of the other models, meaning it had the greatest predictive ability of our five models.
+
+## Dataset
+
+Due to file size limitations, the full processed datasets
+are hosted externally on Kaggle.
+
+[Download the Processed NYC Taxi Dataset](https://www.kaggle.com/datasets/ethanleader/nyc-full)
+
+The dataset includes three Parquet files:
+
+- `train_processed.parquet` — Training data
+- `test_processed.parquet` — Testing and model evaluation data
+- `kaggle_test_processed.parquet` — Kaggle competition prediction data
+
+These datasets contain engineered temporal, holiday,
+rush-hour, and road-network features, including estimated
+driving distances and travel times.
+
+The original dataset is available through the
+[NYC Taxi Trip Duration Competition](https://www.kaggle.com/competitions/nyc-taxi-trip-duration).
